@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Colorful confetti pattern">
+  <rect width="1200" height="800" fill="#fff7df"/>
+  <g opacity="0.72">
+    <circle cx="90" cy="86" r="12" fill="#ff6b6b"/>
+    <circle cx="1016" cy="126" r="10" fill="#2ec4b6"/>
+    <circle cx="665" cy="86" r="8" fill="#7c5cff"/>
+    <circle cx="1138" cy="526" r="11" fill="#ffbe0b"/>
+    <circle cx="208" cy="645" r="9" fill="#2ec4b6"/>
+    <circle cx="765" cy="707" r="12" fill="#ff6b6b"/>
+    <rect x="250" y="93" width="38" height="10" rx="5" fill="#ffbe0b" transform="rotate(18 269 98)"/>
+    <rect x="888" y="230" width="44" height="10" rx="5" fill="#ff6b6b" transform="rotate(-24 910 235)"/>
+    <rect x="105" y="421" width="46" height="10" rx="5" fill="#7c5cff" transform="rotate(-14 128 426)"/>
+    <rect x="518" y="594" width="40" height="10" rx="5" fill="#2ec4b6" transform="rotate(27 538 599)"/>
+    <rect x="1002" y="673" width="42" height="10" rx="5" fill="#7c5cff" transform="rotate(13 1023 678)"/>
+    <path d="M385 188l18 34-38-3z" fill="#2ec4b6"/>
+    <path d="M698 298l28 18-31 16z" fill="#ffbe0b"/>
+    <path d="M333 525l22 24-32 8z" fill="#ff6b6b"/>
+    <path d="M1110 312l18 28-32 2z" fill="#7c5cff"/>
+    <path d="M55 723l27 17-28 14z" fill="#ffbe0b"/>
+    <path d="M840 467c22-22 48-22 70 0" fill="none" stroke="#2ec4b6" stroke-width="9" stroke-linecap="round"/>
+    <path d="M437 712c16-20 39-25 61-8" fill="none" stroke="#7c5cff" stroke-width="8" stroke-linecap="round"/>
+    <path d="M38 248c25-18 52-14 70 9" fill="none" stroke="#ff6b6b" stroke-width="8" stroke-linecap="round"/>
+  </g>
+</svg>
