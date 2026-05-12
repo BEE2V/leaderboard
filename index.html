@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Event Leaderboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="header">
+        <div>
+          <p class="eyebrow">Live timing board</p>
+          <h1>Fastest Finishers</h1>
+        </div>
+        <div class="status-panel" aria-live="polite">
+          <span class="status-dot" id="statusDot" aria-hidden="true"></span>
+          <span class="status-copy">
+            <span id="statusText">Loading results...</span>
+            <span id="updatedAt">Waiting for first refresh</span>
+          </span>
+        </div>
+      </header>
+
+      <section class="podium-section" aria-label="Top three finishers">
+        <div class="podium" id="podium"></div>
+      </section>
+
+      <section class="rankings-section" aria-label="Fourth to tenth place">
+        <div class="section-heading">
+          <h2>Chasing Pack</h2>
+        </div>
+        <div class="rank-list" id="rankList"></div>
+      </section>
+    </main>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>

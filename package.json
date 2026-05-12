@@ -1,0 +1,15 @@
+{
+  "name": "event-leaderboard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "preview": "node scripts/local-preview.mjs",
+    "start": "vercel dev",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
